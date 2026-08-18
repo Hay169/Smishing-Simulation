@@ -1,0 +1,4 @@
+captured_credentials.txt
+pycache/
+*.pyc
+.idea/
